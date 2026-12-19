@@ -6,9 +6,9 @@
   <title>FPS Arena V5</title>
   <meta name="theme-color" content="#05060a" />
   <link rel="icon" type="image/png" href="./assets/icon-192-JD67AjeO.png" />
-  <script type="module" crossorigin src="./assets/index-RuEtBWFZ.js"></script>
+  <script type="module" crossorigin src="./assets/index-Cj6AvNc-.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-BrqJoJeB.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-kdWzOK0Z.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-U9ZNHtv5.css">
 </head>
 <body>
   <div id="game-container">
@@ -84,6 +84,7 @@
         <button id="lb-btn" class="rail-btn"><span class="rail-ico">&#127942;</span><span class="rail-label">RANKS</span></button>
         <button id="prog-btn" class="rail-btn"><span class="rail-ico">&#9733;</span><span class="rail-label">PROGRESS</span></button>
         <button id="settings-btn" class="rail-btn"><span class="rail-ico">&#9881;</span><span class="rail-label">SETTINGS</span></button>
+        <button id="credits-btn" class="rail-btn"><span class="rail-ico">&#127916;</span><span class="rail-label">CREDITS</span></button>
       </nav>
       <div id="lobby-stage">
         <canvas id="stage-canvas" width="520" height="300"></canvas>
@@ -210,6 +211,19 @@
           </div>
         </div>
         <button id="prog-close" class="btn-secondary">CLOSE</button>
+      </div>
+    </div>
+
+    <!-- CREDITS: the game's credits screen. The sponsor line is fixed wording
+         from clause 5.1 of the FPS Arena sponsorship agreement; keep it exact. -->
+    <div id="credits" class="overlay lobby-panel hidden" role="dialog" aria-modal="true" aria-labelledby="credits-heading">
+      <div class="panel credits-panel">
+        <h2 id="credits-heading">CREDITS</h2>
+        <div class="credits-list">
+          <p class="credits-line">Made by Tapiwa Makandigona</p>
+          <p class="credits-line credits-sponsor">Founding Sponsor — Stanley Nyadzayo</p>
+        </div>
+        <button id="credits-close" class="btn-secondary">CLOSE</button>
       </div>
     </div>
 
